@@ -108,6 +108,17 @@ main {
 .nft__img {
   margin-bottom: 1.7rem;
   border-radius: .5rem;
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+}
+
+.nft__img:hover::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: hsla(178, 100%, 50%, .5)
+              no-repeat url("../images/icon-view.svg") 50% 50%;
 }
 
 .nft__content {
