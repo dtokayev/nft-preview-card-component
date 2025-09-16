@@ -4,11 +4,16 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <!-- Google fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+  <!-- My CSS rules -->
   <link rel="stylesheet" href="./css/styles.css">
   <title>Frontend Mentor | NFT preview card component</title>
   <style>
     .attribution { font-size: 11px; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
+    .attribution a { color: white; }
   </style>
 </head>
 <body>
@@ -22,8 +27,9 @@
           <p class="nft__cost">0.041 ETH</p>
           <p class="nft__expiration-date">3 days left</p>
         </div>
+        <hr />
         <div class="flex-group">
-          <img src="./images/image-avatar.png" alt="Jules Wyvern's profile picture.">
+          <img src="./images/image-avatar.png" alt="Jules Wyvern's profile picture." class="nft__creator__img">
           <p class="nft__creator">Creation of <span>Jules Wyvern</span></p>
         </div>
       </div>

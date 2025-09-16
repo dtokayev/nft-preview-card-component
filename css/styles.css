@@ -1,3 +1,18 @@
+:root {
+  --blue-500: hsl(215, 51%, 70%);
+  --cyan-400: hsl(178, 100%, 50%);
+  --blue-950: hsl(217, 54%, 11%);
+  --blue-900: hsl(216, 50%, 16%);
+  --blue-800: hsl(215, 32%, 27%);
+  --white: hsl(0, 0%, 100%);
+
+  --fw-thin: 300;
+  --fw-regular: 400;
+  --fw-bold: 600;
+
+  --ff-base: "Outfit", sans-serif;
+}
+
 /* 1. Use a more-intuitive box-sizing model */
 *, *::before, *::after {
   box-sizing: border-box;
@@ -17,7 +32,7 @@
 
 body {
   /* 4. Add accessible line-height */
-  line-height: 1.5;
+  line-height: 1.6;
   /* 5. Improve text rendering */
   -webkit-font-smoothing: antialiased;
 }
@@ -46,9 +61,102 @@ h1, h2, h3, h4, h5, h6 {
   text-wrap: balance;
 }
 
-/*
-  10. Create a root stacking context
-*/
-#root, #__next {
-  isolation: isolate;
+body {
+  font-family: var(--ff-base);
+  font-size: 1rem;
+  font-weight: var(--fw-thin);
+  color: var(--blue-500);
+  background-color: var(--blue-950);
+  min-height: 100vh;
+  display: grid;
+  place-content: center;
+  margin: 1.5rem;
+}
+
+.flex-group {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.flex-group:not(:has(span)) {
+  justify-content: space-between;
+}
+
+.nft {
+  --content-spacing: .85rem;
+
+  background-color: var(--blue-900);
+  border-radius: 1rem;
+  overflow: hidden;
+  padding: 1.5rem;
+}
+
+.nft__img {
+  margin-bottom: 1.7rem;
+  border-radius: .5rem;
+}
+
+.nft__content {
+  display: grid;
+  gap: var(--content-spacing);
+}
+
+.nft__title {
+  color: var(--white);
+  font-size: 1.35rem;
+  font-weight: var(--fw-bold);
+  line-height: 1;
+}
+
+.nft__cost {
+  color: var(--cyan-400);
+  font-weight: var(--fw-bold);
+  display: inline-flex;
+  align-items: center;
+  gap: .5em;
+
+  &::before {
+    content: '';
+    background-image: url("../images/icon-ethereum.svg");
+    width: 11px;
+    height: 18px;
+  }
+}
+
+.nft__expiration-date {
+  font-weight: var(--fw-regular);
+  display: inline-flex;
+  align-items: center;
+  gap: .5em;
+
+  &::before {
+    content: '';
+    background-image: url("../images/icon-clock.svg");
+    width: 17px;
+    height: 17px;
+  }
+}
+
+hr {
+  color: var(--blue-800);
+}
+
+.nft__creator__img {
+  width: 2.1rem;
+  border: 1px solid var(--white);
+  border-radius: 50%;
+}
+
+.nft__creator {
+  font-weight: var(--fw-regular);
+
+  span {
+    color: var(--white);
+  }
+}
+
+footer a {
+  color: var(--white);
 }
